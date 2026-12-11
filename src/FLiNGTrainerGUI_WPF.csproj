@@ -1,0 +1,72 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>FLiNGTrainerGUI_WPF</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>True</UseWPF>
+    <TargetFramework>net462</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ApplicationDefinition Remove="FLiNGTrainerGUI_WPF\App.xaml" />
+    <ApplicationDefinition Include="FLiNGTrainerGUI_WPF\App.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="app.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\ApplySetting.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\CheatOption.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\CheatOptionLabel.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\CheatOptionSetComboBox.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\CheatOptionSetValue.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\CheatOptionToolTip.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\CheatOptionWithInput.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\CheatOptionWithInputAdjustment.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\CustomComboBox.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\CustomSpacer.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\CustomTextBox.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\CustomTextBoxWithAdjustment.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\FlatButton.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\InitializingOverlay.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\TextButton.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF.Controls\ToggleSetting.xaml" />
+    <Page Remove="FLiNGTrainerGUI_WPF\MainWindow.xaml" />
+    <Page Remove="themes\generic.xaml" />
+    <Page Remove="themes\styleminexitbuttons.xaml" />
+    <Page Remove="themes\stylepushtogglebutton.xaml" />
+    <Page Remove="themes\stylescrollbar.xaml" />
+    <Page Remove="themes\styletogglebutton.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\ApplySetting.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/applysetting.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\CheatOption.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/cheatoption.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\CheatOptionLabel.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/cheatoptionlabel.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\CheatOptionSetComboBox.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/cheatoptionsetcombobox.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\CheatOptionSetValue.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/cheatoptionsetvalue.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\CheatOptionToolTip.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/cheatoptiontooltip.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\CheatOptionWithInput.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/cheatoptionwithinput.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\CheatOptionWithInputAdjustment.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/cheatoptionwithinputadjustment.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\CustomComboBox.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/customcombobox.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\CustomSpacer.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/customspacer.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\CustomTextBox.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/customtextbox.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\CustomTextBoxWithAdjustment.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/customtextboxwithadjustment.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\FlatButton.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/flatbutton.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\InitializingOverlay.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/initializingoverlay.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\TextButton.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/textbutton.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF.Controls\ToggleSetting.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/togglesetting.xaml" />
+    <Page Include="FLiNGTrainerGUI_WPF\MainWindow.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="mainwindow.xaml" />
+    <Page Include="themes\generic.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/generic.xaml" />
+    <Page Include="themes\styleminexitbuttons.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/styleminexitbuttons.xaml" />
+    <Page Include="themes\stylepushtogglebutton.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/stylepushtogglebutton.xaml" />
+    <Page Include="themes\stylescrollbar.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/stylescrollbar.xaml" />
+    <Page Include="themes\styletogglebutton.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/styletogglebutton.xaml" />
+    <Resource Remove="resources\wemod.jpg" />
+    <Resource Include="resources\wemod.jpg" LogicalName="resources/wemod.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+</Project>

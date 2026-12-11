@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<UserControl x:Class="FLiNGTrainerGUI_WPF.Controls.CustomTextBox" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:FLiNGTrainerGUI_WPF.Controls" Foreground="#FFFF8000" FontFamily="Microsoft YaHei" Width="100" Height="20" BorderBrush="#FFFF8000" Focusable="True" GotFocus="UserControl_GotFocus">
+  <Grid Height="20">
+    <TextBox Name="m_textbox" BorderBrush="#FFFF8000" Foreground="#FFFF8000" BorderThickness="0,0,0,1" FontSize="13" HorizontalContentAlignment="Center" VerticalContentAlignment="Bottom" VerticalAlignment="Center" Padding="0,0,0,-1" Background="#00000000" PreviewTextInput="m_textbox_PreviewTextInput">
+      <Control.Template>
+        <ControlTemplate TargetType="{x:Type TextBox}">
+          <Border Name="border" BorderBrush="{TemplateBinding Control.BorderBrush}" BorderThickness="{TemplateBinding Control.BorderThickness}" Background="{TemplateBinding Control.Background}" SnapsToDevicePixels="True">
+            <ScrollViewer Name="PART_ContentHost" Focusable="False" HorizontalScrollBarVisibility="Hidden" VerticalScrollBarVisibility="Hidden" />
+          </Border>
+        </ControlTemplate>
+      </Control.Template>
+    </TextBox>
+  </Grid>
+</UserControl>

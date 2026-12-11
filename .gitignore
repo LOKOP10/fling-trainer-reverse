@@ -1,0 +1,8 @@
+*.exe
+*.pdb
+*.tmp
+*.log
+__pycache__/
+bin/
+obj/
+.vs/
